@@ -1,0 +1,32 @@
+File: ABPSender_19
+Seed: 8808
+Trails: 8
+Number of walks: 262
+Size of reference graph: 19 states
+Alphabet_size: 25 symbols
+
+Size of actual model(APTA): 8067
+Correct merges: 134
+Incorrect merges: 41
+Size of learned model (baised_EDSM): 30
+number of hard patterns: 25
+number of blocked potential-merges by hard patterns: 6024
+number of soft patterns: 65
+number of biased potential-merges by soft patterns: 0
+Total time spent in EDSM (seconds): 4629.8751
+
+
+Evaluation Report:
+number of Positive traces: 1048
+number of Negative traces: 1048
+True Positive: 97
+True Negative: 1047
+False Positive: 1
+False Negative: 951
+Precision: 0.99
+Recall: 0.09
+Specificity: 1.00
+F-measure: 0.20
+Accuracy: 0.50
+BCR: 0.50
+Structural Difference: 0.6288699690402477

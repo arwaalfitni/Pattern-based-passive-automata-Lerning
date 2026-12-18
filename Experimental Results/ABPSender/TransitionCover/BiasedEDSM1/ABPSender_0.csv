@@ -1,0 +1,11 @@
+File,Seed,Trails,Number of walks,Size of reference graph,Alphabet_size,Size of actual model(APTA),Correct merges,Incorrect merges,Size of learned model (baised_EDSM),number of hard patterns,number of blocked potential-merges by hard patterns,number of soft patterns,number of biased potential-merges by soft patterns,Total time spent in EDSM (seconds),number of Positive traces,number of Negative traces,True Positive,True Negative,False Positive,False Negative,Precision,Recall,Specificity,F-measure,Accuracy,BCR,Structural Difference,ratioOfCorrectMerge,ratioOfRejected2CompletedMerges
+ABPSender_3_0,6969,3,0,27 states,37 symbols,4884,310,118,61,37,92069,95,0,18988.7863,744,744,1,744,0,743,1.00,0.00,1.00,0.00,0.50,0.50,0.4041001120919154,72.43,21511.45
+ABPSender_2_0,1524,2,0,27 states,37 symbols,4884,310,118,61,37,92069,95,0,18458.8833,744,744,2,744,0,742,1.00,0.00,1.00,0.00,0.50,0.50,0.4041001120919154,72.43,21511.45
+ABPSender_9_0,2388,9,0,27 states,37 symbols,4884,310,118,61,37,92069,95,0,19423.2536,744,744,4,744,0,740,1.00,0.01,1.00,0.00,0.50,0.50,0.4041001120919154,72.43,21511.45
+ABPSender_8_0,2926,8,0,27 states,37 symbols,4884,310,118,61,37,92069,95,0,18779.9272,744,744,4,744,0,740,1.00,0.01,1.00,0.00,0.50,0.50,0.4041001120919154,72.43,21511.45
+ABPSender_7_0,2132,7,0,27 states,37 symbols,4884,310,118,61,37,92069,95,0,18477.9803,744,744,0,744,0,744,0.00,0.00,0.00,0.00,0.50,0.00,0.4041001120919154,72.43,21511.45
+ABPSender_0_0,4203,0,0,27 states,37 symbols,4884,310,118,61,37,92069,95,0,18126.5996,744,744,0,744,0,744,0.00,0.00,0.00,0.00,0.50,0.00,0.4041001120919154,72.43,21511.45
+ABPSender_1_0,8709,1,0,27 states,37 symbols,4884,310,118,61,37,92069,95,0,18409.0739,744,744,1,744,0,743,1.00,0.00,1.00,0.00,0.50,0.50,0.4041001120919154,72.43,21511.45
+ABPSender_5_0,6738,5,0,27 states,37 symbols,4884,310,118,61,37,92069,95,0,18259.6192,744,744,2,744,0,742,1.00,0.00,1.00,0.00,0.50,0.50,0.4041001120919154,72.43,21511.45
+ABPSender_4_0,289,4,0,27 states,37 symbols,4884,310,118,61,37,92069,95,0,19246.9934,744,744,1,744,0,743,1.00,0.00,1.00,0.00,0.50,0.50,0.4041001120919154,72.43,21511.45
+ABPSender_6_0,2990,6,0,27 states,37 symbols,4884,310,118,61,37,92069,95,0,18160.3472,744,744,3,744,0,741,1.00,0.00,1.00,0.00,0.50,0.50,0.4041001120919154,72.43,21511.45

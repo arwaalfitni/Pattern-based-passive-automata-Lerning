@@ -1,0 +1,27 @@
+File: ABPSender
+Seed: 2990
+Trails: 6
+Number of walks: 1313
+Size of reference graph: 27 states
+Alphabet_size: 37 symbols
+
+Size of actual model(APTA): 64342
+Correct merges: 75
+Incorrect merges: 0
+Size of learned model (baised_EDSM): 31137
+number of hard patterns: 37
+number of blocked potential-merges by hard patterns: 847
+number of soft patterns: 145
+number of biased potential-merges by soft patterns: 0
+Total time spent in EDSM (seconds): 119903.7005
+
+
+DFASAT Statistics:
+Number of colors used (automata_size): 54
+Number of SAT solver calls: 52
+Number of variables in the last SAT call: 2161552
+Number of clauses in the last SAT call: 251522166
+SAT result: TIMEOUT
+Total time spent in SAT solver (seconds): 18323.2031
+Total time spent in SAT solver (seconds): 18323.2042
+

@@ -1,0 +1,11 @@
+File,Seed,Trails,Number of walks,Size of reference graph,Alphabet_size,Size of actual model(APTA),Correct merges,Incorrect merges,Size of learned model(sicco_EDSM),Total time spent in EDSM (seconds),Number of colors used (automata_size),Number of SAT solver calls,Number of variables in the last SAT call,Number of clauses in the last SAT call,SAT result,Total time spent in SAT solver (seconds),number of Positive traces,number of Negative traces,True Positive,True Negative,False Positive,False Negative,Precision,Recall,Specificity,F-measure,Accuracy,BCR,Structural Difference,ratioOfCorrectMerge,ratioOfRejected2CompletedMerges
+ABPSender_9_193,2388,9,193,27 states,37 symbols,5257,295,103,2620,16650.8278,54,52,650151,53803331,TIMEOUT,13811.9368,,,,,,,,-1,-1,-1,,-1,-1,74.12,0.00
+ABPSender_2_193,1524,2,193,27 states,37 symbols,5260,293,87,2628,18418.2242,54,52,650575,53758183,TIMEOUT,13711.2061,,,,,,,,-1,-1,-1,,-1,-1,77.11,0.00
+ABPSender_1_193,8709,1,193,27 states,37 symbols,5252,250,82,2606,14167.9529,54,52,649409,53334585,TIMEOUT,13736.7755,,,,,,,,-1,-1,-1,,-1,-1,75.30,0.00
+ABPSender_5_193,6738,5,193,27 states,37 symbols,5259,257,78,2629,16149.4249,54,52,650628,53512370,TIMEOUT,13634.2313,,,,,,,,-1,-1,-1,,-1,-1,76.72,0.00
+ABPSender_6_193,2990,6,193,27 states,37 symbols,5259,254,97,2623,16100.9208,54,52,650310,53560276,TIMEOUT,13796.8201,,,,,,,,-1,-1,-1,,-1,-1,72.36,0.00
+ABPSender_7_193,2132,7,193,27 states,37 symbols,5260,293,103,2626,23516.1370,54,52,650469,53834077,TIMEOUT,13772.1776,,,,,,,,-1,-1,-1,,-1,-1,73.99,0.00
+ABPSender_4_193,289,4,193,27 states,37 symbols,5259,261,78,2621,20370.3640,54,52,650204,53478866,TIMEOUT,13695.5485,,,,,,,,-1,-1,-1,,-1,-1,76.99,0.00
+ABPSender_0_193,4203,0,193,27 states,37 symbols,5259,255,70,2629,19208.4395,54,52,650628,53456190,TIMEOUT,13678.6308,,,,,,,,-1,-1,-1,,-1,-1,78.46,0.00
+ABPSender_8_193,2926,8,193,27 states,37 symbols,5251,281,85,2622,15193.9881,54,52,650257,53637549,TIMEOUT,13740.8910,,,,,,,,-1,-1,-1,,-1,-1,76.78,0.00
+ABPSender_3_193,6969,3,193,27 states,37 symbols,5262,264,83,2614,14753.1888,54,52,649833,53474831,TIMEOUT,13756.8640,,,,,,,,-1,-1,-1,,-1,-1,76.08,0.00

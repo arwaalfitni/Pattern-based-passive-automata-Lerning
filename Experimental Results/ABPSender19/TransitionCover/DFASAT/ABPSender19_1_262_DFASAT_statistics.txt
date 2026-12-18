@@ -1,0 +1,39 @@
+File: ABPSender_19
+Seed: 8336
+Trails: 1
+Number of walks: 262
+Size of reference graph: 19 states
+Alphabet_size: 25 symbols
+
+Size of actual model(APTA): 8027
+Size of APTA after merging rejected states: 8027
+Correct merges: 104
+Incorrect merges: 17
+Size of learned model(sicco_EDSM): 4001
+Total time spent in EDSM (seconds): 189476.4559
+
+
+DFASAT Statistics:
+Number of colors used (automata_size): 33
+Number of SAT solver calls: 32
+Number of variables in the last SAT call: 230076
+Number of clauses in the last SAT call: 15113768
+SAT result: SAT
+Total time spent in SAT solver (seconds): 6825.0389
+Total time spent in SAT solver (seconds): 6825.0389
+
+
+Evaluation Report:
+number of Positive traces: 1048
+number of Negative traces: 1048
+True Positive: 91
+True Negative: 1019
+False Positive: 29
+False Negative: 957
+Precision: 0.76
+Recall: 0.09
+Specificity: 0.97
+F-measure: 0.20
+Accuracy: 0.50
+BCR: 0.50
+Structural Difference: 0.3181286549707602

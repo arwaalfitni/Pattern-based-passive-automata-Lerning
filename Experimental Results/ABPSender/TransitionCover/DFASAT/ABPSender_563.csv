@@ -1,0 +1,11 @@
+File,Seed,Trails,Number of walks,Size of reference graph,Alphabet_size,Size of actual model(APTA),Correct merges,Incorrect merges,Size of learned model(sicco_EDSM),Total time spent in EDSM (seconds),Number of colors used (automata_size),Number of SAT solver calls,Number of variables in the last SAT call,Number of clauses in the last SAT call,SAT result,Total time spent in SAT solver (seconds),number of Positive traces,number of Negative traces,True Positive,True Negative,False Positive,False Negative,Precision,Recall,Specificity,F-measure,Accuracy,BCR,Structural Difference,ratioOfCorrectMerge,ratioOfRejected2CompletedMerges
+ABPSender_5_563,6738,5,563,27 states,37 symbols,24811,94,21,12379,52527.5113,54,52,1167378,120497160,TIMEOUT,15724.5735,,,,,,,,-1,-1,-1,,-1,-1,81.74,0.00
+ABPSender_0_563,4203,0,563,27 states,37 symbols,,,,,,,,,,,,,,,,,,,-1,-1,-2,,-2,-2,0.00,0.00
+ABPSender_2_563,1524,2,563,27 states,37 symbols,24873,62,4,12325,13963.2560,42,41,838740,71680881,SAT,10778.2598,2252,2252,52,2244,8,2200,0.87,0.02,1.00,0.00,0.50,0.50,0.3591133347230908,93.94,0.00
+ABPSender_9_563,2388,9,563,27 states,37 symbols,24879,68,4,12070,21076.5489,54,52,1151001,118093513,TIMEOUT,15236.8228,,,,,,,,-1,-1,-1,,-1,-1,94.44,0.00
+ABPSender_7_563,2132,7,563,27 states,37 symbols,,,,,,,,,,,,,,,,,,,-1,-1,-2,,-2,-2,0.00,0.00
+ABPSender_6_563,2990,6,563,27 states,37 symbols,,,,,,,,,,,,,,,,,,,-1,-1,-2,,-2,-2,0.00,0.00
+ABPSender_8_563,2926,8,563,27 states,37 symbols,,,,,,,,,,,,,,,,,,,-1,-1,-2,,-2,-2,0.00,0.00
+ABPSender_1_563,8709,1,563,27 states,37 symbols,,,,,,,,,,,,,,,,,,,-1,-1,-2,,-2,-2,0.00,0.00
+ABPSender_3_563,6969,3,563,27 states,37 symbols,,,,,,,,,,,,,,,,,,,-1,-1,-2,,-2,-2,0.00,0.00
+ABPSender_4_563,289,4,563,27 states,37 symbols,,,,,,,,,,,,,,,,,,,-1,-1,-2,,-2,-2,0.00,0.00

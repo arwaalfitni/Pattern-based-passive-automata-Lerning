@@ -1,0 +1,11 @@
+File,Seed,Trails,Number of walks,Size of reference graph,Alphabet_size,Size of actual model(APTA),Correct merges,Incorrect merges,Size of learned model(sicco_EDSM),Total time spent in EDSM (seconds),Number of colors used (automata_size),Number of SAT solver calls,Number of variables in the last SAT call,Number of clauses in the last SAT call,SAT result,Total time spent in SAT solver (seconds),number of Positive traces,number of Negative traces,True Positive,True Negative,False Positive,False Negative,Precision,Recall,Specificity,F-measure,Accuracy,BCR,Structural Difference,ratioOfCorrectMerge,ratioOfRejected2CompletedMerges
+ABPSender_9_1313,2388,9,1313,27 states,37 symbols,,,,,,,,,,,,,,,,,,,-1,-1,-2,,-2,-2,0.00,0.00
+ABPSender_0_1313,4203,0,1313,27 states,37 symbols,,,,,,,,,,,,,,,,,,,-1,-1,-2,,-2,-2,0.00,0.00
+ABPSender_7_1313,2132,7,1313,27 states,37 symbols,64398,75,0,31197,147337.6845,54,52,2164732,251941986,TIMEOUT,18298.6241,,,,,,,,-1,-1,-1,,-1,-1,100.00,0.00
+ABPSender_6_1313,2990,6,1313,27 states,37 symbols,64342,70,0,31043,166265.1655,54,52,2156570,250836358,TIMEOUT,18079.1996,,,,,,,,-1,-1,-1,,-1,-1,100.00,0.00
+ABPSender_1_1313,8709,1,1313,27 states,37 symbols,64291,74,1,31992,155948.8650,54,52,2206867,257504601,TIMEOUT,18010.8874,,,,,,,,-1,-1,-1,,-1,-1,98.67,0.00
+ABPSender_3_1313,6969,3,1313,27 states,37 symbols,64421,72,1,31572,168182.7294,54,52,2184607,254554625,TIMEOUT,18508.2013,,,,,,,,-1,-1,-1,,-1,-1,98.63,0.00
+ABPSender_2_1313,1524,2,1313,27 states,37 symbols,64322,72,1,30898,134816.9171,54,52,2148885,249838647,TIMEOUT,17970.4206,,,,,,,,-1,-1,-1,,-1,-1,98.63,0.00
+ABPSender_8_1313,2926,8,1313,27 states,37 symbols,64390,74,0,31361,103885.5560,54,52,2173424,253083876,TIMEOUT,18151.3661,,,,,,,,-1,-1,-1,,-1,-1,100.00,0.00
+ABPSender_4_1313,289,4,1313,27 states,37 symbols,64316,73,1,32022,160525.4887,54,52,2208457,257708893,TIMEOUT,18185.8729,,,,,,,,-1,-1,-1,,-1,-1,98.65,0.00
+ABPSender_5_1313,6738,5,1313,27 states,37 symbols,64264,73,1,30981,100876.7715,54,52,2153284,250425016,TIMEOUT,17927.0361,,,,,,,,-1,-1,-1,,-1,-1,98.65,0.00

@@ -1,0 +1,7 @@
+File: ABPSender
+Seed: 5865
+Trails: 1
+Number of walks: 5813
+Size of reference graph: 27 states
+Alphabet_size: 37 symbols
+
